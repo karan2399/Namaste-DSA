@@ -1,0 +1,37 @@
+// # Intuition
+// Only look at the min price of the stock.
+
+// # Approach
+// Keep track of min price before arr[i] and change min if (min < arr[i])
+// Also change maxProfit if diff(arr[i],min) > maxProfit
+
+// # Complexity
+// # Time complexity:
+// O(n), where n is the number of prices. The loop iterates once over the array.
+
+// # Space complexity:
+// O(1), constant extra space, since only a few variables are used regardless of input size.
+
+
+// # Code
+
+/**
+ * @param {number[]} prices
+ * @return {number}
+ */
+var maxProfit = function(prices) {
+    let min = Infinity;
+    let max = -Infinity;
+
+    for(let i = 0; i < prices.length; i++){
+        if(prices[i] < min){
+            min = prices[i]
+        }
+        let diff = prices[i] - min;
+        if(diff > max){
+            max = diff;
+        }
+    }
+
+    return max;
+};
