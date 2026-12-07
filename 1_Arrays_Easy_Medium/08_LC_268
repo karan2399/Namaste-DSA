@@ -1,0 +1,27 @@
+// # Intuition
+// Find the Sum of Array of Digits, Find the actualSum (n * (n + 1))/2 and find the difference
+
+
+// # Complexity
+// # Time complexity: 
+// O(n), where n is nums.length. The loop iterates once over all elements to compute the sum.
+
+// # Space complexity:
+// O(1), since it uses a constant amount of extra space regardless of input size.
+
+// # Code
+/**
+ * @param {number[]} nums
+ * @return {number}
+ */
+var missingNumber = function(nums) {    
+    let sum = 0;
+    for(let i = 0; i< nums.length;i++){
+        sum += nums[i];
+    }
+
+    let ActualSum = (nums.length * (nums.length +1))/2;
+
+    return ActualSum - sum;
+
+}
