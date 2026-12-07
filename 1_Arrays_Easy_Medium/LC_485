@@ -1,0 +1,30 @@
+// # Intuition
+// Keep two counter, one is ones and the other is maxOnes
+
+// # Complexity
+// # Time complexity: 
+// O(n), where n is the length of nums. The loop traverses each element once, performing constant-time work per iteration.
+
+// # Space complexity: 
+// O(1), since only a fixed number of variables are used, regardless of input size.
+
+// # Code
+/**
+ * @param {number[]} nums
+ * @return {number}
+ */
+var findMaxConsecutiveOnes = function(nums) {
+    let ones = 0;
+    let maxOnes = -Infinity;
+    for(let i = 0; i < nums.length; i++){
+        if(nums[i] === 1){
+            ones++;
+        }else {
+            ones = 0;
+        }
+        maxOnes = ones > maxOnes ? ones : maxOnes;
+
+    }
+    return maxOnes;
+
+};

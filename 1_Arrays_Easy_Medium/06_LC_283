@@ -1,0 +1,33 @@
+# Intuition
+One Pointer to iterate the array
+
+# Approach
+Another pointer to track where non-zero element is inserted
+
+# Complexity
+
+## Time complexity: 
+O(n), where n is the length of nums. The loop iterates once through the array to move non-zero elements forward, and the second loop fills the remainder with zeros. Together, they perform a constant amount of work per element.
+
+## Space complexity: 
+O(1) auxiliary space. The algorithm modifies the input array in place and uses only a few extra variables (pointer, i).
+
+# Code
+```javascript []
+/**
+ * @param {number[]} nums
+ * @return {void} Do not return anything, modify nums in-place instead.
+ */
+var moveZeroes = function(nums) {
+  let pointer = 0; 
+   for(let i = 0; i < nums.length; i++){
+        if(nums[i] !== 0){
+            nums[pointer] = nums[i];
+            pointer++;
+        }
+   }
+   for(let i =pointer; i <nums.length;i++){
+        nums[i] = 0;
+   }  
+};
+```
