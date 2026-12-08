@@ -1,0 +1,28 @@
+# Intuition
+Use bitwise OR to eliminate duplicates.
+
+# Approach
+When you XOR a with a it gives 0, when you XOR a with 0, it gives a.
+
+# Complexity
+# Time complexity:
+O(n), where n is the length of nums. Each element is processed once in a single pass.
+
+# Space complexity: 
+O(1), aside from the few scalar variables, since it uses a constant amount of extra space.
+# Code
+```javascript []
+/**
+ * @param {number[]} nums
+ * @return {number}
+ */
+var singleNumber = function(nums) {
+
+    let xor = 0;
+
+    for(let i = 0; i < nums.length; i++){
+        xor = xor ^ nums[i]
+    }
+    return xor;
+};
+```
