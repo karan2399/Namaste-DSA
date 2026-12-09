@@ -1,0 +1,38 @@
+# Intuition
+Keep Dividing the number by 2 if it is a perfect divisor if not, return false.
+
+
+# Complexity
+
+# Time complexity:
+
+O(log n) because each recursive call halves n until it reaches 1. The number of calls is proportional to the exponent in the power-of-two representation.
+
+# Space complexity: 
+- O(log n) stack space due to recursion depth, since each call adds a stack frame until termination.
+
+# Code
+```javascript []
+/**
+ * @param {number} n
+ * @return {boolean}
+ */
+var isPowerOfTwo = function(n) {
+
+    if(n === 0){
+        return false;
+    }
+    if (n === 1 ) {
+        return true;
+    }
+
+
+    if (n % 2 === 0) {
+        n = n / 2;
+        return isPowerOfTwo(n)
+    } else {
+        return false;
+    }
+   
+};
+```
