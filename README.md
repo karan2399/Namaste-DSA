@@ -33,6 +33,7 @@ This repository includes clean JavaScript implementations, dry-run explanations,
   08_LC_268
   09_LC_136
   10_LC_231
+  11_SUM_OF_FIRST_N_NUMBERS
 2_Recursion_Easy_Medium/
 3_Searching_Sorting_Easy_Medium/
 4_LinkedList_Easy_Medium/
@@ -50,7 +51,7 @@ README.md
 | Module | Status | Files |
 | --- | --- | --- |
 | [Warmup](0_Warmup/) | In progress | [1.html](0_Warmup/1.html), [2.html](0_Warmup/2.html), [3.html](0_Warmup/3.html), [4.html](0_Warmup/4.html), [5.html](0_Warmup/5.html), [6_Count_Digits_In_an_Integer.html](0_Warmup/6_Count_Digits_In_an_Integer.html) |
-| [Arrays Easy Medium](1_Arrays_Easy_Medium/) | In progress | [01_LC_26](1_Arrays_Easy_Medium/01_LC_26), [02_LC_27](1_Arrays_Easy_Medium/02_LC_27), [03_LC_344](1_Arrays_Easy_Medium/03_LC_344), [04_LC_121](1_Arrays_Easy_Medium/04_LC_121), [05_LC_88](1_Arrays_Easy_Medium/05_LC_88), [06_LC_283](1_Arrays_Easy_Medium/06_LC_283), [07_LC_485](1_Arrays_Easy_Medium/07_LC_485), [08_LC_268](1_Arrays_Easy_Medium/08_LC_268), [09_LC_136](1_Arrays_Easy_Medium/09_LC_136), [10_LC_231](1_Arrays_Easy_Medium/10_LC_231) |
+| [Arrays Easy Medium](1_Arrays_Easy_Medium/) | In progress | [01_LC_26](1_Arrays_Easy_Medium/01_LC_26), [02_LC_27](1_Arrays_Easy_Medium/02_LC_27), [03_LC_344](1_Arrays_Easy_Medium/03_LC_344), [04_LC_121](1_Arrays_Easy_Medium/04_LC_121), [05_LC_88](1_Arrays_Easy_Medium/05_LC_88), [06_LC_283](1_Arrays_Easy_Medium/06_LC_283), [07_LC_485](1_Arrays_Easy_Medium/07_LC_485), [08_LC_268](1_Arrays_Easy_Medium/08_LC_268), [09_LC_136](1_Arrays_Easy_Medium/09_LC_136), [10_LC_231](1_Arrays_Easy_Medium/10_LC_231), [11_SUM_OF_FIRST_N_NUMBERS](1_Arrays_Easy_Medium/11_SUM_OF_FIRST_N_NUMBERS) |
 | [Recursion Easy Medium](2_Recursion_Easy_Medium/) | Not started | - |
 | [Searching Sorting Easy Medium](3_Searching_Sorting_Easy_Medium/) | Not started | - |
 | [LinkedList Easy Medium](4_LinkedList_Easy_Medium/) | Not started | - |
