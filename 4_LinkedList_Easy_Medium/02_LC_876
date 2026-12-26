@@ -1,0 +1,63 @@
+/**
+ * Definition for singly-linked list.
+ * function ListNode(val, next) {
+ *     this.val = (val===undefined ? 0 : val)
+ *     this.next = (next===undefined ? null : next)
+ * }
+ */
+/**
+ * 
+ * 1st Approach
+ * @param {ListNode} head
+ * @return {ListNode}
+ */
+var middleNode = function(head) {
+    let curr = head; 
+    let size = 0;
+
+    while(curr.next !== null){
+        curr = curr.next;
+        size++;
+    }
+    size++;
+    curr = head;
+
+    let middle = Math.floor(size/2);
+
+    for(let i = 0 ; i < middle;i++){
+        curr = curr.next;
+    }
+    return curr;
+
+};
+
+
+// 2nd Approach
+
+
+/**
+ * Definition for singly-linked list.
+ * function ListNode(val, next) {
+ *     this.val = (val===undefined ? 0 : val)
+ *     this.next = (next===undefined ? null : next)
+ * }
+ */
+/**
+ * @param {ListNode} head
+ * @return {ListNode}
+ */
+var middleNode = function(head) {
+
+    let slow = head;
+    let fast = head;
+
+
+    while(fast !== null && fast.next !== null){
+        slow = slow.next;
+        fast = fast.next.next;
+    }
+    return slow;
+};
+
+// Time: O ( n )
+// Space: O ( 1 )
